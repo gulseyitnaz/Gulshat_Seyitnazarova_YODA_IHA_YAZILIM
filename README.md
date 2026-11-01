@@ -1,0 +1,1 @@
+# Gulshat_Seyitnazarova_YODA_IHA_YAZILIM
